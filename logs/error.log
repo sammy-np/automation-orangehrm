@@ -1,0 +1,30 @@
+2026-01-25:37:32 [main] ERRORs LoggerManager - This is error message
+2026-01-25:37:32 [main] FATALs LoggerManager - This is fatal message
+2026-01-25:37:43 [main] ERRORs LoggerManager - This is error message
+2026-01-25:37:43 [main] FATALs LoggerManager - This is fatal message
+2026-01-25:45:29 [main] ERRORs BaseClass - This is error message
+2026-01-25:45:29 [main] FATALs BaseClass - This is fatal message
+2026-01-25:45:40 [main] ERRORs BaseClass - This is error message
+2026-01-25:45:40 [main] FATALs BaseClass - This is fatal message
+2026-01-25:45:57 [main] ERRORs BaseClass - This is error message
+2026-01-25:45:57 [main] FATALs BaseClass - This is fatal message
+2026-01-25 23:51:23 [main] ERROR BaseClass - This is error message
+2026-01-25 23:51:23 [main] FATAL BaseClass - This is fatal message
+2026-01-25 23:51:33 [main] ERROR BaseClass - This is error message
+2026-01-25 23:51:33 [main] FATAL BaseClass - This is fatal message
+2026-01-25 23:54:27 [main] ERROR BaseClass - This is error message
+2026-01-25 23:54:27 [main] FATAL BaseClass - This is fatal message
+2026-01-25 23:54:40 [main] ERROR BaseClass - This is error message
+2026-01-25 23:54:40 [main] FATAL BaseClass - This is fatal message
+2026-01-25 23:54:56 [main] ERROR BaseClass - This is error message
+2026-01-25 23:54:56 [main] FATAL BaseClass - This is fatal message
+2026-01-27 21:32:11 [main] ERROR BaseClass - Failed to Navigate to the URL: invalid argument
+  (Session info: chrome=144.0.7559.97)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f3890ba140dae84a125e65a5dfe05c26, get {url=qa-enroll.corenroll.com/pukarhamal }]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.97, chrome: {chromedriverVersion: 144.0.7559.96 (d7b80622cfab..., userDataDir: C:\Users\saiya\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63611}, goog:processID: 14216, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63611/devtoo..., se:cdpVersion: 144.0.7559.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f3890ba140dae84a125e65a5dfe05c26
+2026-01-27 21:32:13 [main] ERROR BaseClass - This is error message
+2026-01-27 21:32:13 [main] FATAL BaseClass - This is fatal message

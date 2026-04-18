@@ -1,0 +1,126 @@
+2026-01-25:37:22 [main] INFO s LoggerManager - config.properties file loaded
+2026-01-25:37:26 [main] INFO s LoggerManager - ChromeDriver Instance is created
+2026-01-25:37:32 [main] INFO s LoggerManager - WebDriver Initialized adn Browser Maximized
+2026-01-25:37:32 [main] TRACEs LoggerManager - This is trace message
+2026-01-25:37:32 [main] DEBUGs LoggerManager - This is debug message
+2026-01-25:37:32 [main] WARN s LoggerManager - This is warn message
+2026-01-25:37:32 [main] INFO s LoggerManager - WebDriver Instance is created
+2026-01-25:37:32 [main] INFO s LoggerManager - Entered text: admin
+2026-01-25:37:32 [main] INFO s LoggerManager - Entered text: admin
+2026-01-25:37:32 [main] INFO s LoggerManager - Clicked an element
+2026-01-25:37:35 [main] INFO s LoggerManager - Text are Matching:Invalid credentials equals Invalid credentials
+2026-01-25:37:35 [main] INFO s LoggerManager - Web Driver instance is closed
+2026-01-25:37:36 [main] INFO s LoggerManager - ChromeDriver Instance is created
+2026-01-25:37:43 [main] INFO s LoggerManager - WebDriver Initialized adn Browser Maximized
+2026-01-25:37:43 [main] TRACEs LoggerManager - This is trace message
+2026-01-25:37:43 [main] DEBUGs LoggerManager - This is debug message
+2026-01-25:37:43 [main] WARN s LoggerManager - This is warn message
+2026-01-25:37:43 [main] INFO s LoggerManager - WebDriver Instance is created
+2026-01-25:37:43 [main] INFO s LoggerManager - Entered text: admin
+2026-01-25:37:43 [main] INFO s LoggerManager - Entered text: admin123
+2026-01-25:37:43 [main] INFO s LoggerManager - Clicked an element
+2026-01-25:37:46 [main] INFO s LoggerManager - Clicked an element
+2026-01-25:37:49 [main] INFO s LoggerManager - Clicked an element
+2026-01-25:37:51 [main] INFO s LoggerManager - Web Driver instance is closed
+2026-01-25:45:21 [main] INFO s BaseClass - config.properties file loaded
+2026-01-25:45:23 [main] INFO s BaseClass - ChromeDriver Instance is created
+2026-01-25:45:29 [main] INFO s BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-25:45:29 [main] TRACEs BaseClass - This is trace message
+2026-01-25:45:29 [main] DEBUGs BaseClass - This is debug message
+2026-01-25:45:29 [main] WARN s BaseClass - This is warn message
+2026-01-25:45:29 [main] INFO s BaseClass - WebDriver Instance is created
+2026-01-25:45:29 [main] INFO s BaseClass - Entered text: admin
+2026-01-25:45:29 [main] INFO s BaseClass - Entered text: admin
+2026-01-25:45:30 [main] INFO s BaseClass - Clicked an element
+2026-01-25:45:32 [main] INFO s BaseClass - Text are Matching:Invalid credentials equals Invalid credentials
+2026-01-25:45:32 [main] INFO s BaseClass - Web Driver instance is closed
+2026-01-25:45:33 [main] INFO s BaseClass - ChromeDriver Instance is created
+2026-01-25:45:40 [main] INFO s BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-25:45:40 [main] TRACEs BaseClass - This is trace message
+2026-01-25:45:40 [main] DEBUGs BaseClass - This is debug message
+2026-01-25:45:40 [main] WARN s BaseClass - This is warn message
+2026-01-25:45:40 [main] INFO s BaseClass - WebDriver Instance is created
+2026-01-25:45:40 [main] INFO s BaseClass - Entered text: admin
+2026-01-25:45:41 [main] INFO s BaseClass - Entered text: admin123
+2026-01-25:45:41 [main] INFO s BaseClass - Clicked an element
+2026-01-25:45:43 [main] INFO s BaseClass - Clicked an element
+2026-01-25:45:47 [main] INFO s BaseClass - Clicked an element
+2026-01-25:45:49 [main] INFO s BaseClass - Web Driver instance is closed
+2026-01-25:45:50 [main] INFO s BaseClass - ChromeDriver Instance is created
+2026-01-25:45:57 [main] INFO s BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-25:45:57 [main] TRACEs BaseClass - This is trace message
+2026-01-25:45:57 [main] DEBUGs BaseClass - This is debug message
+2026-01-25:45:57 [main] WARN s BaseClass - This is warn message
+2026-01-25:45:57 [main] INFO s BaseClass - WebDriver Instance is created
+2026-01-25:45:57 [main] INFO s BaseClass - Entered text: admin
+2026-01-25:45:57 [main] INFO s BaseClass - Entered text: admin123
+2026-01-25:45:57 [main] INFO s BaseClass - Clicked an element
+2026-01-25:46:00 [main] INFO s BaseClass - Web Driver instance is closed
+2026-01-25 23:51:14 [main] INFO  BaseClass - config.properties file loaded
+2026-01-25 23:51:16 [main] INFO  BaseClass - ChromeDriver Instance is created
+2026-01-25 23:51:23 [main] INFO  BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-25 23:51:23 [main] TRACE BaseClass - This is trace message
+2026-01-25 23:51:23 [main] DEBUG BaseClass - This is debug message
+2026-01-25 23:51:23 [main] WARN  BaseClass - This is warn message
+2026-01-25 23:51:23 [main] INFO  BaseClass - WebDriver Instance is created
+2026-01-25 23:51:23 [main] INFO  BaseClass - Entered text: admin
+2026-01-25 23:51:23 [main] INFO  BaseClass - Entered text: admin
+2026-01-25 23:51:23 [main] INFO  BaseClass - Clicked an element
+2026-01-25 23:51:25 [main] INFO  BaseClass - Text are Matching:Invalid credentials equals Invalid credentials
+2026-01-25 23:51:25 [main] INFO  BaseClass - Web Driver instance is closed
+2026-01-25 23:51:26 [main] INFO  BaseClass - ChromeDriver Instance is created
+2026-01-25 23:51:33 [main] INFO  BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-25 23:51:33 [main] TRACE BaseClass - This is trace message
+2026-01-25 23:51:33 [main] DEBUG BaseClass - This is debug message
+2026-01-25 23:51:33 [main] WARN  BaseClass - This is warn message
+2026-01-25 23:51:33 [main] INFO  BaseClass - WebDriver Instance is created
+2026-01-25 23:51:33 [main] INFO  BaseClass - Entered text: admin
+2026-01-25 23:51:33 [main] INFO  BaseClass - Entered text: admin123
+2026-01-25 23:51:33 [main] INFO  BaseClass - Clicked an element
+2026-01-25 23:51:36 [main] INFO  BaseClass - Clicked an element
+2026-01-25 23:51:41 [main] INFO  BaseClass - Clicked an element
+2026-01-25 23:51:43 [main] INFO  BaseClass - Web Driver instance is closed
+2026-01-25 23:54:17 [main] INFO  BaseClass - config.properties file loaded
+2026-01-25 23:54:19 [main] INFO  BaseClass - ChromeDriver Instance is created
+2026-01-25 23:54:27 [main] INFO  BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-25 23:54:27 [main] TRACE BaseClass - This is trace message
+2026-01-25 23:54:27 [main] DEBUG BaseClass - This is debug message
+2026-01-25 23:54:27 [main] WARN  BaseClass - This is warn message
+2026-01-25 23:54:27 [main] INFO  ActionDriver - WebDriver Instance is created
+2026-01-25 23:54:27 [main] INFO  ActionDriver - Entered text: admin
+2026-01-25 23:54:27 [main] INFO  ActionDriver - Entered text: admin
+2026-01-25 23:54:27 [main] INFO  ActionDriver - Clicked an element
+2026-01-25 23:54:30 [main] INFO  ActionDriver - Text are Matching:Invalid credentials equals Invalid credentials
+2026-01-25 23:54:30 [main] INFO  BaseClass - Web Driver instance is closed
+2026-01-25 23:54:31 [main] INFO  BaseClass - ChromeDriver Instance is created
+2026-01-25 23:54:40 [main] INFO  BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-25 23:54:40 [main] TRACE BaseClass - This is trace message
+2026-01-25 23:54:40 [main] DEBUG BaseClass - This is debug message
+2026-01-25 23:54:40 [main] WARN  BaseClass - This is warn message
+2026-01-25 23:54:40 [main] INFO  ActionDriver - WebDriver Instance is created
+2026-01-25 23:54:40 [main] INFO  ActionDriver - Entered text: admin
+2026-01-25 23:54:40 [main] INFO  ActionDriver - Entered text: admin123
+2026-01-25 23:54:40 [main] INFO  ActionDriver - Clicked an element
+2026-01-25 23:54:43 [main] INFO  ActionDriver - Clicked an element
+2026-01-25 23:54:46 [main] INFO  ActionDriver - Clicked an element
+2026-01-25 23:54:49 [main] INFO  BaseClass - Web Driver instance is closed
+2026-01-25 23:54:50 [main] INFO  BaseClass - ChromeDriver Instance is created
+2026-01-25 23:54:56 [main] INFO  BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-25 23:54:56 [main] TRACE BaseClass - This is trace message
+2026-01-25 23:54:56 [main] DEBUG BaseClass - This is debug message
+2026-01-25 23:54:56 [main] WARN  BaseClass - This is warn message
+2026-01-25 23:54:56 [main] INFO  ActionDriver - WebDriver Instance is created
+2026-01-25 23:54:56 [main] INFO  ActionDriver - Entered text: admin
+2026-01-25 23:54:56 [main] INFO  ActionDriver - Entered text: admin123
+2026-01-25 23:54:58 [main] INFO  ActionDriver - Clicked an element
+2026-01-25 23:54:59 [main] INFO  BaseClass - Web Driver instance is closed
+2026-01-27 21:32:09 [main] INFO  BaseClass - config.properties file loaded
+2026-01-27 21:32:09 [main] INFO  BaseClass - Setting up webdriver for:DummyClass2
+2026-01-27 21:32:11 [main] INFO  BaseClass - ChromeDriver Instance is created
+2026-01-27 21:32:13 [main] INFO  BaseClass - WebDriver Initialized adn Browser Maximized
+2026-01-27 21:32:13 [main] TRACE BaseClass - This is trace message
+2026-01-27 21:32:13 [main] DEBUG BaseClass - This is debug message
+2026-01-27 21:32:13 [main] WARN  BaseClass - This is warn message
+2026-01-27 21:32:13 [main] INFO  ActionDriver - WebDriver Instance is created
+2026-01-27 21:32:13 [main] INFO  BaseClass - Action Driver Instance is created
+2026-01-27 21:32:13 [main] INFO  BaseClass - Web Driver instance is closed

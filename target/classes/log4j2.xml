@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration status="WARN">
+	<appenders>
+		<!--Console Appender-->
+		<console name="Console" target="SYSTEM_OUT">
+			<patternlayout
+				pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n" />
+		</console>
+
+
+		<!-- General Appender-->
+		<file name="FileLogger" filename="logs/app.log" append="true">
+			<filters>
+				<!-- Exclusive Error and Fatal Logs-->
+				<thresholdfilter level="error" onMatch="DENY"
+					onMismatch="ACCEPT" />
+			</filters>
+			<patternlayout
+				pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n" />
+		</file>
+
+		<!-- Error File Appender-->
+		<file name="ErrorFileLogger" filename="logs/error.log" append="true">
+			<filters>
+				<!-- Include only Error and Fatal Logs-->
+				<thresholdfilter level="error" onMatch="ACCEPT"
+					onMismatch="DENY" />
+			</filters>
+			<patternlayout
+				pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n" />
+		</file>
+	</appenders>
+	<loggers>
+		<!-- logger for com.[package-name] (specify the package name here) -->
+		<logger name="com.benefitstore" level="trace" additivity="false">
+			<appenderref ref="Console" />
+			<appenderref ref="FileLogger" />
+			<appenderref ref="ErrorFileLogger" />
+		</logger>
+	</loggers>
+</configuration>
