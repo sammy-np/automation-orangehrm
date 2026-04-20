@@ -11,6 +11,6 @@ public class DummyClass extends BaseClass{
 		String title = driver.getTitle();
 		assert title.equals("OrangeHRM") : "Test Failed - Title is not Matching";
 		
-		System.out.println("Test Passes - Title is 100 % Mathcing");
+		System.out.println("Test Passes - Title is Mathcing");
 	}
 }
